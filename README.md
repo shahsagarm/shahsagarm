@@ -12,13 +12,12 @@
 
 ## 🛠️ Products I helped build
 
-All five are live, in production, with real users:
+All four are live, in production, with real users:
 
 - **[MokoBoko](https://mokoboko.xyz)** — class booking platform for a boutique fitness studio in Lisbon. Full stack: booking app, admin console, Express API with Stripe.
 - **[Fiskil](https://www.fiskil.com)** — consumer data sharing infrastructure for banks and energy providers. Customer console, Go services on Google Cloud, docs platform with an AI assistant and MCP server.
 - **[Lantern](https://withlantern.com)** — AI marketing platform. React Flow workflow builder, Express/Fastify APIs, Temporal jobs powering the AI agents.
 - **[Wingie](https://www.wingie.com)** — flight comparison and booking marketplace.
-- **[Pepehousing](https://pepehousing.com)** — verified flat rentals in Poland, front end with typed data layer and Storybook.
 
 ## 🧰 The tools I reach for
 
@@ -39,7 +38,7 @@ All five are live, in production, with real users:
 ## 📫 Reach me
 
 - 🌐 Website: [sagarshah.dev](https://sagarshah.dev)
-- 📄 CV: [Download](https://sagarshah.dev/files/sagar-shah-full-stack-ai-engineer.pdf)
+- 📄 Resume: [Download](https://sagarshah.dev/files/sagar-shah-full-stack-ai-engineer.pdf)
 - ✉️ Email: [reachsagarshah@gmail.com](mailto:reachsagarshah@gmail.com)
 - 🐦 X: [@shahsagarm](https://x.com/shahsagarm)
 
